@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alertus · Um botão no bolso que avisa quem você escolheu</title>
+  <meta name="description" content="Botão físico de pânico com conexão própria. Um clique e sua rede de proteção recebe seu pedido de ajuda com a localização, por WhatsApp, SMS e ligação, até alguém confirmar que viu.">
+  <meta name="theme-color" content="#10151F">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Alertus · Um botão no bolso que avisa quem você escolheu">
+  <meta property="og:description" content="Botão de pânico com conexão própria. Sua rede de proteção é avisada por WhatsApp, SMS e ligação até alguém confirmar.">
+  <meta property="og:image" content="https://alertushq.github.io/preview/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://alertushq.github.io/preview/">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#inicio" aria-label="Alertus, início">
+      <img src="assets/favicon.svg" alt="" width="32" height="32">
+      <span>Alertus</span>
+    </a>
+    <a class="btn btn--small" href="#contato">Falar com a equipe</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- 1. Proposta de valor -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow">Botão de pânico com conexão própria</p>
+        <h1>Um botão no bolso que avisa quem você escolheu.</h1>
+        <p class="lead">Um clique e as pessoas da sua rede de proteção recebem seu pedido de ajuda com a sua localização, por <strong>WhatsApp, SMS e ligação</strong>, até alguém confirmar que viu.</p>
+        <div class="actions">
+          <a class="btn" href="#contato">Falar com a equipe</a>
+          <a class="btn btn--ghost" href="#como-funciona">Como funciona</a>
+        </div>
+      </div>
+
+      <figure class="hero__art" aria-label="Ilustração: o botão Alertus envia um pedido de ajuda e um contato confirma que recebeu">
+        <svg viewBox="-30 40 470 340" aria-hidden="true">
+          <defs>
+            <linearGradient id="dev" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2A3344"/>
+              <stop offset="1" stop-color="#1A2130"/>
+            </linearGradient>
+          </defs>
+          <!-- ondas -->
+          <g fill="none" stroke="#3B6CF2">
+            <circle class="wave w1" cx="130" cy="210" r="70" stroke-width="2" opacity=".55"/>
+            <circle class="wave w2" cx="130" cy="210" r="110" stroke-width="1.5" opacity=".35"/>
+            <circle class="wave w3" cx="130" cy="210" r="150" stroke-width="1" opacity=".2"/>
+          </g>
+          <!-- dispositivo -->
+          <rect x="88" y="150" width="84" height="120" rx="36" fill="url(#dev)" stroke="#3A4150" stroke-width="2"/>
+          <circle cx="130" cy="200" r="24" fill="#3B6CF2"/>
+          <circle cx="130" cy="200" r="15" fill="none" stroke="#fff" stroke-width="3" opacity=".85"/>
+          <circle cx="130" cy="200" r="6" fill="#fff"/>
+          <rect x="118" y="248" width="24" height="4" rx="2" fill="#3A4150"/>
+          <!-- canais -->
+          <g class="chip c1" transform="translate(262 62)">
+            <rect width="150" height="44" rx="22" fill="#2A3344"/>
+            <text x="22" y="28">WhatsApp</text>
+          </g>
+          <g class="chip c2" transform="translate(292 128)">
+            <rect width="120" height="44" rx="22" fill="#2A3344"/>
+            <text x="22" y="28">SMS</text>
+          </g>
+          <g class="chip c3" transform="translate(276 194)">
+            <rect width="136" height="44" rx="22" fill="#2A3344"/>
+            <text x="22" y="28">Ligação</text>
+          </g>
+          <!-- confirmação -->
+          <g class="ack" transform="translate(196 290)">
+            <rect width="230" height="64" rx="16" fill="#E8ECF2"/>
+            <circle cx="30" cy="32" r="14" fill="#3B6CF2"/>
+            <path d="M23 32l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="54" y="28" class="ack__t">Maria confirmou</text>
+            <text x="54" y="46" class="ack__s">que recebeu · há 1 min</text>
+          </g>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 2. Problema -->
+  <section class="section problem">
+    <div class="wrap narrow">
+      <h2>Na hora em que mais importa, o celular pode não estar ao alcance.</h2>
+      <p>Os botões de pânico comuns dependem de uma central de monitoramento paga ou de um celular pareado por perto. Mas o celular pode estar na bolsa, sem bateria ou sem sinal, e desbloquear a tela para pedir ajuda nem sempre é possível.</p>
+    </div>
+  </section>
+
+  <!-- 3. Como funciona -->
+  <section class="section" id="como-funciona">
+    <div class="wrap">
+      <p class="eyebrow">Como funciona</p>
+      <h2>Três passos, nenhum deles depende do celular.</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__n">1</span>
+          <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="24" height="36" rx="12" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="20" r="6" fill="currentColor"/></svg>
+          <h3>Aperte o botão</h3>
+          <p>Um clique pede ajuda. Segurar por 3 segundos indica uma emergência de saúde. Há um modo de teste para treinar sem assustar ninguém.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">2</span>
+          <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="30" r="4" fill="currentColor"/><path d="M14 22a14 14 0 0 1 20 0M8 16a22 22 0 0 1 32 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>O sinal sai pela rede própria</h3>
+          <p>O botão usa LoRaWAN, uma rede de longo alcance e baixo consumo, sem depender de celular ou Wi-Fi nas áreas com cobertura.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">3</span>
+          <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="18" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="33" cy="18" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 38c1-7 6-10 11-10s10 3 11 10M22 38c1-7 6-10 11-10s10 3 11 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>Sua rede é avisada até alguém responder</h3>
+          <p>Os contatos que você escolheu recebem sua localização por WhatsApp, SMS e ligação. O aviso se repete a cada minuto até alguém confirmar que viu.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. Diferenciais -->
+  <section class="section section--alt">
+    <div class="wrap">
+      <p class="eyebrow">Por que o Alertus</p>
+      <h2>Pensado para a hora em que o celular não ajuda.</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Sua rede, não uma central</h3>
+          <p>Quem recebe o pedido de ajuda são as pessoas em quem você confia: família, amigos, vizinhos ou a equipe da sua empresa.</p>
+        </article>
+        <article class="card">
+          <h3>Insiste até alguém confirmar</h3>
+          <p>O aviso não para na primeira mensagem. Ele se repete por vários canais até que um dos contatos confirme que recebeu.</p>
+        </article>
+        <article class="card">
+          <h3>Independe do celular</h3>
+          <p>O caminho do pedido de ajuda não passa pelo app. O aplicativo serve para organizar sua rede, treinar os gestos e acompanhar o botão.</p>
+        </article>
+        <article class="card">
+          <h3>Privacidade por padrão</h3>
+          <p>Seus contatos só veem sua localização durante um pedido de ajuda. Não existe rastreamento contínuo.</p>
+        </article>
+      </div>
+
+      <div class="area">
+        <div class="area__copy">
+          <h3>Situação da área</h3>
+          <p>Ao entrar numa região com histórico elevado de ocorrências, você recebe o fato, com data e fonte, e a opção de compartilhar sua localização com alguém de confiança. Sem alarmismo e sem promessas.</p>
+        </div>
+        <div class="area__msg" aria-label="Exemplo de mensagem da Situação da área">
+          <p class="area__label">Situação da área · Centro, Serra</p>
+          <p>Esta área registrou <strong>23 ocorrências</strong> nos últimos <strong>6 meses</strong>, com incidência elevada de <strong>roubos a pedestres</strong> (fonte: SESP-ES). Quer compartilhar sua localização com a Maria por 30 min?</p>
+          <p class="area__note">Exemplo ilustrativo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Para quem -->
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Para quem</p>
+      <h2>Para pessoas e para negócios.</h2>
+      <div class="audience">
+        <article class="aud">
+          <h3>Pessoas e famílias</h3>
+          <ul>
+            <li>Idosos que moram sozinhos ou passam o dia fora</li>
+            <li>Quem trabalha na rua ou volta tarde para casa</li>
+            <li>Famílias que querem uma rede de apoio simples, sem central paga</li>
+          </ul>
+        </article>
+        <article class="aud">
+          <h3>Comércios e empresas</h3>
+          <ul>
+            <li>Um ou mais botões no caixa, no estoque ou com a equipe</li>
+            <li>Quem é avisado muda conforme o dia e o horário</li>
+            <li>Sirene no local, acionada pelo botão</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Status e apoio -->
+  <section class="section section--alt status">
+    <div class="wrap narrow">
+      <p class="eyebrow">Em desenvolvimento</p>
+      <h2>Inovação capixaba, com apoio público.</h2>
+      <p>O Alertus está em desenvolvimento e foi aprovado no Programa Centelha 3 do Espírito Santo, com recursos da FAPES e da FINEP. O projeto está em execução entre 2026 e 2027.</p>
+    </div>
+    <div class="wrap">
+      <figure class="proto">
+        <img src="assets/prototipo-bancada.jpg" alt="Placa eletrônica do primeiro protótipo do Alertus, com antena, dentro de uma caixa branca" width="720" height="530">
+        <figcaption>Primeiro protótipo de bancada. O objetivo é uma versão compacta, para levar no bolso.</figcaption>
+      </figure>
+      <div class="supporters" aria-label="Apoio">
+        <img src="assets/apoio/centelha.png" alt="Programa Centelha" width="300" height="120">
+        <img src="assets/apoio/fapes.svg" alt="FAPES, Fundação de Amparo à Pesquisa e Inovação do Espírito Santo" width="300" height="93">
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Contato -->
+  <section class="section cta" id="contato">
+    <div class="wrap narrow">
+      <h2>Quer levar o Alertus para sua empresa, sua equipe ou seus clientes?</h2>
+      <p>Fale com a equipe para conhecer o projeto, conversar sobre parcerias e sobre como o Alertus pode atender o seu negócio.</p>
+      <a class="btn btn--large" href="mailto:contato@alertus.com.br?subject=Contato%20comercial%20%E2%80%93%20Alertus">Escrever para contato@alertus.com.br</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span class="brand brand--small"><img src="assets/favicon.svg" alt="" width="20" height="20"> Alertus</span>
+    <a href="mailto:contato@alertus.com.br">contato@alertus.com.br</a>
+    <span>© 2026 Alertus</span>
+  </div>
+</footer>
+
+</body>
+</html>
